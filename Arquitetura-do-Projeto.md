@@ -6,6 +6,11 @@ A **arquitetura de software** define o modo como a aplicação deve ser composta
 
 Os **requisitos funcionais** são aqueles que especificam o que o sistema deve fazer, ou seja, qual função ele terá de exercer. Geralmente, esses requisitos funcionais são definidos pelas **regras de negócios**, na qual restringem e definem as limitações e as ações de cada funcionalidade da aplicação.
 
+### Quais são requisitos funcionais?
+
+Os requisitos desse projeto estão apresentados, por meio das [issues](https://github.com/OtavioVB/OVB.Demos.Ecommerce/issues), de modo a demonstrar quais funcionalidades devem ser implementadas e/ou refatoradas pelo **desenvolvedor**. A seguir os requisitos funcionais e suas discussões:
+- [Criação da Conta de Usuário](https://github.com/OtavioVB/OVB.Demos.Ecommerce/issues/5)
+
 ## Requisitos Não Funcionais
 
 Quando falamos em **requisitos não funcionais** ou também chamados de **atributos de qualidade**, estamos falando de requisitos que tangem o modo como o sistema fará o **requisito funcional**, em outras palavras, os **requisitos não funcionais** são aqueles que estipulam e rotulam o modo como os **requisitos funcionais** serão colocados em práticas. 
