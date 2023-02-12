@@ -1,6 +1,6 @@
 # Introdução
 
-A **arquitetura de software** define o modo como a aplicação deve ser composta e como os componentes da aplicação se relacionam com elementos externos, bem como seus elementos internos. Regularmente, a escolha da arquitetura de software irá depender das **regras de negócios** (Requisito Funcional) do projeto, assim como, irá depender dos **requisitos não funcionais** a serem atingidos.
+A **arquitetura de software** define o modo como a aplicação deve ser composta e como os componentes da aplicação se relacionam com elementos externos, bem como seus elementos internos. Regularmente, a escolha da arquitetura de software irá depender das **regras de negócios** ([requisito funcional](https://github.com/OtavioVB/OVB.Demos.Ecommerce/wiki/Arquitetura-do-Projeto#requisitos-funcionais)) do projeto, assim como, irá depender dos **[requisitos não funcionais](https://github.com/OtavioVB/OVB.Demos.Ecommerce/wiki/Arquitetura-do-Projeto#requisitos-n%C3%A3o-funcionais)** a serem atingidos.
 
 ## Requisitos Funcionais
 
@@ -21,15 +21,15 @@ Quando falamos em **requisitos não funcionais** ou também chamados de **atribu
 
 ### Disponibilidade
 
-### Reusabilidade
+A **disponibilidade** é um requisito funcional destinado a tornar o sistema disponível mesmo a quedas parciais ou interferência na transferência de dados pela rede. Normalmente, quando fala-se em disponibilidade, estamos levando em consideração a necessidade do sistema estar disponível para utilização, mesmo que um serviço externo ou interno esteja indisponível.
+
+### Usabilidade
+
+A **usabilidade** é um requisito funcional destinado a rotular a dificuldade do usuário em conseguir utilizar o sistema em sua totalidade, em outras palavras, ele verifica o quanto o sistema é fácil de usar.
 
 ### Portabilidade
 
-### Manutenibilidade
-
-### Confiabilidade 
-
-### Segurança
+A **portabilidade** é um requisito funcional destinado a restringir em quais plataformas e sistemas a aplicação terá a capacidade de permanecer ativa e se relacionar com serviços externos.
 
 # Arquitetura Monolítica
 
