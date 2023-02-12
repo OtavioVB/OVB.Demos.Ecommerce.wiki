@@ -30,3 +30,9 @@ Quando falamos em **requisitos não funcionais** ou também chamados de **atribu
 ### Confiabilidade 
 
 ### Segurança
+
+# Arquitetura Monolítica
+
+# Arquitetura Monolítica Distríbuida
+
+# Arquitetura Microsserviços
