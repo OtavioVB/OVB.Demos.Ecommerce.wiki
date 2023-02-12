@@ -13,7 +13,7 @@ Os requisitos desse projeto estão apresentados, por meio das [issues](https://g
 
 ### Problemas relacionado aos requisitos funcionais e o papel do desenvolvedor como questionador
 
-Atualmente, quanto mais próximo das regras de negócios estão as pessoas, mais distantes estão do processo de desenvolvimento do código, assim sendo, diversas vezes, os requisitos funcionais apresentados ao desenvolvedores nem sempre são o mais claro e o suficiente para o processo de desenvolvimento e definição das tarefas, dito isso, pode-se dizer que é papel do programador, **não supor**, mas perguntar e oferecer sugestões.
+Atualmente, quanto mais próximo das regras de negócios estão as pessoas, mais distantes estão do processo de desenvolvimento do código, assim sendo, diversas vezes, os requisitos funcionais apresentados ao desenvolvedores nem sempre são o mais claro e o suficiente para o processo de desenvolvimento, dito isso, pode-se dizer que é papel do programador, **não supor**, mas perguntar para que as **expectativas sejam alinhadas** e não haja **insuficiência de requisitos**.
 
 ## Requisitos Não Funcionais
 
