@@ -33,6 +33,8 @@ A **portabilidade** é um requisito funcional destinado a restringir em quais pl
 
 # Arquitetura Monolítica
 
+A **arquitetura monolítica** é aquela, na qual as regras de negócios e seus serviços permanecerão rodando em um único processo.
+
 # Arquitetura Monolítica Distríbuida
 
 # Arquitetura Microsserviços
