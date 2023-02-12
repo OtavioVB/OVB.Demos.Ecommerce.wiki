@@ -11,6 +11,10 @@ Os **requisitos funcionais** são aqueles que especificam o que o sistema deve f
 Os requisitos desse projeto estão apresentados, por meio das [issues](https://github.com/OtavioVB/OVB.Demos.Ecommerce/issues), de modo a demonstrar quais funcionalidades devem ser implementadas e/ou refatoradas pelo **desenvolvedor**. A seguir os requisitos funcionais e suas discussões:
 - [Criação da Conta de Usuário](https://github.com/OtavioVB/OVB.Demos.Ecommerce/issues/5)
 
+### Problemas relacionado aos requisitos funcionais e o papel do desenvolvedor como questionador
+
+Atualmente, quanto mais próximo das regras de negócios estão as pessoas, mais distantes estão do processo de desenvolvimento do código, assim sendo, diversas vezes, os requisitos funcionais apresentados ao desenvolvedores nem sempre são o mais claro e o suficiente para o processo de desenvolvimento e definição das tarefas, dito isso, pode-se dizer que é papel do programador, **não supor**, mas perguntar e oferecer sugestões.
+
 ## Requisitos Não Funcionais
 
 Quando falamos em **requisitos não funcionais** ou também chamados de **atributos de qualidade**, estamos falando de requisitos que tangem o modo como o sistema fará o **requisito funcional**, em outras palavras, os **requisitos não funcionais** são aqueles que estipulam e rotulam o modo como os **requisitos funcionais** serão colocados em práticas. 
