@@ -36,3 +36,4 @@ Quando falamos em **requisitos não funcionais** ou também chamados de **atribu
 # Arquitetura Monolítica Distríbuida
 
 # Arquitetura Microsserviços
+
