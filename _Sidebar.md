@@ -1,6 +1,7 @@
 1. [Página Inicial](https://github.com/OtavioVB/OVB.Demos.Ecommerce/wiki)
     - [Sobre o Autor](https://github.com/OtavioVB/OVB.Demos.Ecommerce/wiki#-sobre-o-autor)
     - [Objetivos](https://github.com/OtavioVB/OVB.Demos.Ecommerce/wiki#-objetivo-do-projeto)
+    - [Como rodar o projeto](https://github.com/OtavioVB/OVB.Demos.Ecommerce/wiki#%EF%B8%8F-como-rodar-o-projeto)
 1. [Arquitetura do Projeto](https://github.com/OtavioVB/OVB.Demos.Ecommerce/wiki/Arquitetura-do-Projeto)
     - [Requisitos](https://github.com/OtavioVB/OVB.Demos.Ecommerce/wiki/Arquitetura-do-Projeto#introdu%C3%A7%C3%A3o)
         - [Requisitos Funcionais](https://github.com/OtavioVB/OVB.Demos.Ecommerce/wiki/Arquitetura-do-Projeto#requisitos-funcionais)
