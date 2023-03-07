@@ -31,13 +31,15 @@ A **usabilidade** é um requisito funcional destinado a rotular a dificuldade do
 
 A **portabilidade** é um requisito funcional destinado a restringir em quais plataformas e sistemas a aplicação terá a capacidade de permanecer ativa e se relacionar com serviços externos.
 
-# Arquitetura Monolítica
+# Como escolher o tipo de arquitetura?
+
+## Arquitetura Monolítica
 
 A **arquitetura monolítica** é aquela, na qual as regras de negócios e a aplicação de origem permanecerão rodando em um único processo. Desse modo, não necessariamente os serviços/dependências externas precisam estar rodando nesse mesmo processo, mas o ponto central de funcionamento de todo processo de negócio precisa estar centralizado em um único processo.
 
 Quando se pensa em arquitetura monolítica, os custos para manter a **aplicação rodando na nuvem é mais baixo**, já que a quantidade de hospedagem dedicadas a aplicação são menores comparada a arquiteturas distríbuidas.
 
-# Arquitetura Monolítica Distríbuida
+## Arquitetura Monolítica Distríbuida
 
-# Arquitetura Microsserviços
+## Arquitetura Microsserviços
 
