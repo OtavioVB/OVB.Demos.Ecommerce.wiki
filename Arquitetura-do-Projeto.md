@@ -39,11 +39,11 @@ O papel do **arquiteto de software** é conseguir aproveitar e maximizar tudo qu
 
 ## Arquitetura de Software perante Startup's
 
-**Startup's** são empresas que estão passando por um processo de desenvolvimento e consolidação das suas regras de negócios, normalmente, centralizam tais processos em algo disruptivo que tenha um retorno alto perto do investimento inicial. Frequentemente, startup's estão associadas ao desenvolvimento de inovações, seja no âmbito tecnológico ou não.
+**Startup's** são empresas que estão passando por um processo de desenvolvimento e consolidação das suas regras de negócios, normalmente, centralizam tais processos em algo disruptivo que tenha um retorno alto perto do investimento inicial. Frequentemente, startup's estão associadas a implementação de inovações, seja no âmbito tecnológico ou não.
 
-Dessa forma, a **necessidade de desenvolver e implementar** é primordial e colocado como ponto fundamental durante o desenvolvimento. Vale ressaltar que como **startup's** estão em cenários imprevisíveis em que o custo para manter equipe de desenvolvimento e regra de negócios está centrado em investimento e não em um cenário que a própria companhia consegue suprir seus custos, há uma imprescindibilidade tremenda para realizar **entrega rápida de serviços**, assim como, **entregar o necessário com o necessário**.
+Dessa forma, a **necessidade de desenvolver e implementar** é primordial e colocado como ponto fundamental durante o desenvolvimento. Vale ressaltar que como **startup's** estão em cenários imprevisíveis em que o custo para manter equipe de desenvolvimento e regra de negócios está centrado em investimento de terceiros e não em um cenário que a própria companhia consegue suprir seus custos, há uma imprescindibilidade tremenda para realizar **entrega rápida de serviços**, assim como, `entregar o necessário com o necessário`.
 
-Assim sendo, conforme pelo contexto exemplificado, o **arquiteto de software** nessas circustâncias, acaba visando a entrega rápida das features, bem como o menor custo possível para a implementação.
+Assim sendo, conforme pelo contexto exemplificado, o **arquiteto de software** nessas circustâncias, acaba visando a escolha pela arquitetura de acordo com o tempo de entrega das features, bem como o menor custo possível para que isso aconteça. Vale lembrar, que nesses cenários, o desenvolvedor não é menos qualificado que outros por estar em casos como esse. Desenvolvedores com uma boa capacidade analítica e resiliente conseguem se destacar em qualquer formato corporativo, tendo em vista que possuem uma qualificação para entender as necessidades e os problemas a serem resolvidos dentro da startup.
 
 ## Arquitetura de Software perante corporações bem consolidadas
 
