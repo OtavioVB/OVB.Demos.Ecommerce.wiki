@@ -47,6 +47,10 @@ Assim sendo, conforme pelo contexto exemplificado, o **arquiteto de software** n
 
 ## Arquitetura de Software perante corporações bem consolidadas
 
+**Corporações bem consolidadas** são empresas em que já possuem um grande mercado e precisa continuar potencializando seus recursos, bem como continuar mantendo e atualizando recursos que com o passar do tempo podem se tornar obsoletos. Tais corporações possuem um fluxo de trabalho mais burocrático e com um maior rigor, pois como há a necessidade de manter o nome da empresa e manter a regra de negócios inflada por trás dela, é necessário que os funcionários/desenvolvedores estejam com suas ações bem alinhadas com os objetivos e metas dessas empresas.
+
+Além disso, mudanças mal feitas ou mal implementadas, podem surtir efeitos negativos tanto para essas corporações quanto para a infinidade de usuários que acessam frequentemente seus serviços de software, dessa forma, acrescenta-se mais uma justifica para um processo mais analítico, laboral pelo arquiteto de software que, por sua vez, necessita ter uma consciência quanto as consequências que podem provocar pelas suas ações.
+
 # Tipos de Arquitetura
 
 ## Arquitetura Monolítica
