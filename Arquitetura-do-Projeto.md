@@ -21,7 +21,7 @@ Quando falamos em **requisitos não funcionais** ou também chamados de **atribu
 
 ### Disponibilidade
 
-A **disponibilidade** é um requisito funcional destinado a tornar o sistema disponível mesmo a quedas parciais ou interferência na transferência de dados pela rede. Normalmente, quando fala-se em disponibilidade, estamos levando em consideração a necessidade do sistema estar disponível para utilização, mesmo que um serviço externo ou interno esteja indisponível. Conceitos como Retry, Circuit Breaker, Políticas de Resiliências, Balanceamento de Carga, Escalabilidade Horizontal e Vertical, Disaster Recovery, Testes de Unidade, Testes de Integração, Testes de Carga, estão atrelados a esse requisito não funcional.
+A **disponibilidade** é um requisito funcional destinado a tornar o sistema disponível mesmo a quedas parciais ou interferência na transferência de dados pela rede. Normalmente, quando fala-se em disponibilidade, estamos levando em consideração a necessidade do sistema estar disponível para utilização, mesmo que um serviço externo ou interno esteja indisponível. Conceitos como Retry, Circuit Breaker, Políticas de Resiliências, Balanceamento de Carga, Escalabilidade Horizontal e Vertical, Disaster Recovery, Testes de Unidade, Testes de Integração, Testes de Carga, [Microsserviços](https://github.com/OtavioVB/OVB.Demos.Ecommerce/wiki/Arquitetura-do-Projeto/#arquitetura-microsservi%C3%A7os), estão atrelados a esse requisito não funcional.
 
 ### Usabilidade
 
