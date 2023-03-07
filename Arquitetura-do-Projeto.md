@@ -37,9 +37,11 @@ Definir o tipo de arquitetura a ser utilizado no projeto é um processo complexo
 
 O papel do **arquiteto de software** é conseguir aproveitar e maximizar tudo que a corporação tem de potencial para que de fato o software seja empregado e colocado em produção de uma maneira mais alinhada à cultura da empresa e atual situação a que ela se refere. Normalmente, buscando por conjunturas de ambientes corporativos atuais, podemos observar dois tipos bem segregados:
 
-### Arquitetura de Software perante Startup's
+## Arquitetura de Software perante Startup's
 
-### Arquitetura de Software perante corporações bem consolidadas
+## Arquitetura de Software perante corporações bem consolidadas
+
+# Tipos de Arquitetura
 
 ## Arquitetura Monolítica
 
