@@ -11,10 +11,6 @@ O **objetivo** desse projeto é aplicar os principais conceitos utilizados em co
 
 Por enquanto ainda `não é possível rodar o projeto`.
 
-# Tecnologias Utilizadas
-
-# Conceitos Aplicados
-
 # 🧑‍🤝‍🧑 Autor
 
 [Otávio Villas Boas Simoncini Carmanini](https://www.linkedin.com/in/otaviovillasboassimoncinicarmanini/)
