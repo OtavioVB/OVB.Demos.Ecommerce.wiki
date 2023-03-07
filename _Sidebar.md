@@ -17,3 +17,5 @@
 1. [Design Patterns]()
 1. [Políticas de Resiliência](https://github.com/OtavioVB/OVB.Demos.Ecommerce/wiki/Pol%C3%ADticas-de-Resili%C3%AAncia)
 1. [Serviços de Comunicação]()
+1. [Autenticação e Autorização]()
+1. [Criptografia]()
