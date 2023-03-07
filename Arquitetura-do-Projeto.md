@@ -33,7 +33,9 @@ A **portabilidade** é um requisito funcional destinado a restringir em quais pl
 
 # Arquitetura Monolítica
 
-A **arquitetura monolítica** é aquela, na qual as regras de negócios e seus serviços permanecerão rodando em um único processo.
+A **arquitetura monolítica** é aquela, na qual as regras de negócios e a aplicação de origem permanecerão rodando em um único processo. Desse modo, não necessariamente os serviços/dependências externas precisam estar rodando nesse mesmo processo, mas o ponto central de funcionamento de todo processo de negócio precisa estar centralizado em um único processo.
+
+Quando se pensa em arquitetura monolítica, os custos para manter a **aplicação rodando na nuvem é mais baixo**, já que a quantidade de hospedagem dedicadas a aplicação são menores comparada a arquiteturas distríbuidas.
 
 # Arquitetura Monolítica Distríbuida
 
