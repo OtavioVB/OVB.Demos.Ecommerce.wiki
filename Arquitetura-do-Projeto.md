@@ -59,7 +59,7 @@ A **arquitetura monolítica** é aquela, na qual as regras de negócios e a apli
 
 ### Custo
 
-Quando se pensa em arquitetura monolítica, os custos para manter a **aplicação rodando na nuvem é mais baixo**, já que a quantidade de hospedagem dedicadas a aplicação são menores comparada a arquiteturas distríbuidas. Dados retirados da [Azure](https://azure.microsoft.com/pt-br/) em 07/03/2023 mostra que um único serviço de aplicativo para ASP. NET 7 em um servidor Linux possui um custo de 12,41 USD ou R$ 64,41 para o valor do real nesse dia. No entanto, agora imagine em um cenário em que fossem utilizado três serviços de aplicativos, sendo um apigateway e outros dois serviços de aplicativo, isso tornaria o custo para manter a aplicação muito mais caro, já que exigiria o triplo do custo.
+Quando se pensa em arquitetura monolítica, os custos para manter a **aplicação rodando na nuvem é mais baixo**, já que a quantidade de hospedagem dedicadas a aplicação são menores comparada a arquiteturas distríbuidas. Dados retirados da [Azure](https://azure.microsoft.com/pt-br/) em 07/03/2023 mostra que um único serviço de aplicativo para ASP. NET 7 em um servidor Linux possui um custo de US$ 12,41 ou R$ 64,41 para o valor do real nesse dia. No entanto, agora imagine em um cenário em que fossem utilizado três serviços de aplicativos, sendo um apigateway e outros dois serviços de aplicativo, isso tornaria o custo para manter a aplicação muito mais caro, já que exigiria o triplo do custo.
 
 Vale ressaltar, que esse é um exemplo simples, os valores podem ter uma disparidade muito grande quando se tem um sistema contendo serviços de Mensageria, Banco de Dados, Tracing, Métricas e Alertas.
 
