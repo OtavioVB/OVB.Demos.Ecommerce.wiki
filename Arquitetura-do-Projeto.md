@@ -21,7 +21,7 @@ Quando falamos em **requisitos não funcionais** ou também chamados de **atribu
 
 ### Disponibilidade
 
-A **disponibilidade** é um requisito funcional destinado a tornar o sistema disponível mesmo a quedas parciais ou interferência na transferência de dados pela rede. Normalmente, quando fala-se em disponibilidade, estamos levando em consideração a necessidade do sistema estar disponível para utilização, mesmo que um serviço externo ou interno esteja indisponível. Conceitos como Retry, Circuit Breaker, Políticas de Resiliências, Balanceamento de Carga, Escalabilidade Horizontal e Vertical, estão atrelados a esse requisito não funcional.
+A **disponibilidade** é um requisito funcional destinado a tornar o sistema disponível mesmo a quedas parciais ou interferência na transferência de dados pela rede. Normalmente, quando fala-se em disponibilidade, estamos levando em consideração a necessidade do sistema estar disponível para utilização, mesmo que um serviço externo ou interno esteja indisponível. Conceitos como Retry, Circuit Breaker, Políticas de Resiliências, Balanceamento de Carga, Escalabilidade Horizontal e Vertical, Disaster Recovery, Testes de Unidade, Testes de Integração, Testes de Carga, estão atrelados a esse requisito não funcional.
 
 ### Usabilidade
 
@@ -29,7 +29,7 @@ A **usabilidade** é um requisito funcional destinado a rotular a dificuldade do
 
 ### Portabilidade
 
-A **portabilidade** é um requisito funcional destinado a restringir em quais plataformas e sistemas a aplicação terá a capacidade de permanecer ativa e se relacionar com serviços externos. Conceitos como Ports and Adapters, Back For Frontend e Arquitetura Hexagonal está atrelada a esse requisito não funcional.
+A **portabilidade** é um requisito funcional destinado a restringir em quais plataformas e sistemas a aplicação terá a capacidade de permanecer ativa e se relacionar com serviços externos. Conceitos como Protocolos de Comunicação, Chamadas de Procedimento Remoto (RPC/gRPC), Ports and Adapters, Back For Frontend e Arquitetura Hexagonal está atrelada a esse requisito não funcional.
 
 # Como escolher o tipo de arquitetura?
 
