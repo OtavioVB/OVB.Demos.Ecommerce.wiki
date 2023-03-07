@@ -33,6 +33,14 @@ A **portabilidade** é um requisito funcional destinado a restringir em quais pl
 
 # Como escolher o tipo de arquitetura?
 
+Definir o tipo de arquitetura a ser utilizado no projeto é um processo complexo que exige uma capacidade analítica e de experiência muito grande pelo desenvolvedor. Aqui não existe uma resposta válida, primordial para os projetos no geral, para cada caso você terá uma escolha diferente, a depender do contexto e dos fatores preponderantes colocados pela equipe de desenvolvimento e de negócios.
+
+O papel do **arquiteto de software** é conseguir aproveitar e maximizar tudo que a corporação tem de potencial para que de fato o software seja empregado e colocado em produção de uma maneira mais alinhada à cultura da empresa e atual situação a que ela se refere. Normalmente, buscando por conjunturas de ambientes corporativos atuais, podemos observar dois tipos bem segregados:
+
+### Arquitetura de Software perante Startup's
+
+### Arquitetura de Software perante corporações bem consolidadas
+
 ## Arquitetura Monolítica
 
 A **arquitetura monolítica** é aquela, na qual as regras de negócios e a aplicação de origem permanecerão rodando em um único processo. Desse modo, não necessariamente os serviços/dependências externas precisam estar rodando nesse mesmo processo, mas o ponto central de funcionamento de todo processo de negócio precisa estar centralizado em um único processo.
