@@ -65,6 +65,10 @@ Vale ressaltar, que esse é um exemplo simples, os valores podem ter uma dispari
 
 ![image](https://user-images.githubusercontent.com/101956836/223580371-20cb45bf-7529-46be-b3e5-b3bea51b6867.png)
 
+### Manutenção
+
+A **manutenção** de arquiteturas monolíticas é relativa, irá depender do contexto em que sua equipe está inserida.
+
 
 
 ## Arquitetura Monolítica Distríbuida
