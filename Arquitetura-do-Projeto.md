@@ -67,8 +67,9 @@ Vale ressaltar, que esse é um exemplo simples, os valores podem ter uma dispari
 
 ### Manutenção
 
-A **manutenção** de arquiteturas monolíticas é relativa, irá depender do contexto em que sua equipe está inserida.
+A **manutenção** de arquiteturas monolíticas é relativa, irá depender do contexto em você está inserido e do quanto de habilidade para dividir responsabilidade do código sua equipe possui. Pensando em arquiteturas monolíticas, frequentemente, o código-fonte é armazenado em um único repositório, o que é indiferente. No entanto, em casos de uma grande equipe de implementação a utilização de uma arquitetura engessada com baixa flexibilidade como a monolítica faz com que haja uma maior dificuldade para desenvolvimento de novas features, já que grande parte do código estará centralizado em único lugar e feito de modo que seja possível e otimizado para rodar em único processo.
 
+Vale-se dizer que pensando em casos de uma pequena equipe de 1-10 pessoas a arquitetura monolítica pode ser uma boa escolha, já que o código não se inflará tão facilmente e terá uma quantidade de pessoas suficientes para conduzir implementações no mesmo repositório.
 
 
 ## Arquitetura Monolítica Distríbuida
