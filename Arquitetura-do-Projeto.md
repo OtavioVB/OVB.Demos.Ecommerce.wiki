@@ -75,6 +75,8 @@ Vale-se dizer que pensando em casos de uma pequena equipe de 1-10 pessoas a arqu
 
 A primeiro momento, a **arquitetura monolítica** pode ser uma otimização de tempo, o que se encaixa em casos de [Startup's](https://github.com/OtavioVB/OVB.Demos.Ecommerce/wiki/Arquitetura-do-Projeto#arquitetura-de-software-perante-startups), no entanto, a longo prazo, com a evolução das funcionalidades e a necessidade de manutenção, a centralização do código-fonte em um único repositório, em casos de mudança de fatores que compõe a equipe de desenvolvimento podem provocar retardamento para o entendimento e compreensão do projeto por novos desenvolvedores.
 
+Por outro lado, esse tipo de arquitetura tem uma maior afinidade com os desenvolvedores, o que de certo modo provoca uma potencialização do custo de tempo para desenvolvimento de uma nova funcionalidade, haja vista que não há necessidade de um conhecimento tão aprofundado para casos e casos de inconsistência de tráfego de dados.
+
 
 ## Arquitetura Monolítica Distríbuida
 
