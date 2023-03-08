@@ -21,4 +21,3 @@
 1. [Criptografia]()
 1. [Cloud]()
 1. [Escalabilidade]()
-1.
