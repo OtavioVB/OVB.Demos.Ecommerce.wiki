@@ -71,6 +71,10 @@ A **manutenção** de arquiteturas monolíticas é relativa, irá depender do co
 
 Vale-se dizer que pensando em casos de uma pequena equipe de 1-10 pessoas a arquitetura monolítica pode ser uma boa escolha, já que o código não se inflará tão facilmente e terá uma quantidade de pessoas suficientes para conduzir implementações no mesmo repositório.
 
+### Consequências em relação ao tempo
+
+A primeiro momento, a **arquitetura monolítica** pode ser uma otimização de tempo, o que se encaixa em casos de [Startup's](https://github.com/OtavioVB/OVB.Demos.Ecommerce/wiki/Arquitetura-do-Projeto#arquitetura-de-software-perante-startups), no entanto, a longo prazo, com a evolução das funcionalidades e a necessidade de manutenção, a centralização do código-fonte em um único repositório, em casos de mudança de fatores que compõe a equipe de desenvolvimento podem provocar retardamento para o entendimento e compreensão do projeto por novos desenvolvedores.
+
 
 ## Arquitetura Monolítica Distríbuida
 
