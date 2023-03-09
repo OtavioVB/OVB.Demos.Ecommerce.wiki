@@ -89,7 +89,7 @@ A **arquitetura monolítica distríbuida** é aquela que diversos microsserviço
 
 ## Arquitetura Microsserviços
 
-A **arquitetura em microsserviços** é aquela que seus serviços rodam em diferentes processos, assim como, seus serviços de armazenamento de dados, de modo que cada processo contenha seus próprios dependentes externos (por exemplo, banco de dados).
+A **arquitetura em microsserviços** é aquela que seus serviços rodam em diferentes processos, assim como, seus serviços de armazenamento de dados, de modo que cada processo contenha seus próprios dependentes externos (por exemplo, banco de dados) e suas próprias complexidades.
 
 ![image](https://user-images.githubusercontent.com/101956836/223883959-e3d854cf-4fe4-486e-b060-e1c239985415.png)
 
