@@ -57,6 +57,9 @@ Além disso, mudanças mal feitas ou mal implementadas, podem surtir efeitos neg
 
 A **arquitetura monolítica** é aquela, na qual as regras de negócios e a aplicação de origem permanecerão rodando em um único processo. Desse modo, não necessariamente os serviços/dependências externas precisam estar rodando nesse mesmo processo, mas o ponto central de funcionamento de todo processo de negócio precisa estar centralizado em um único ponto de origem.
 
+![image](https://user-images.githubusercontent.com/101956836/223882714-5fa8f8fc-bf93-4fca-848b-0528bf0cbee4.png)
+
+
 ### Custo
 
 Quando se pensa em arquitetura monolítica, os custos para manter a **aplicação rodando na nuvem é mais baixo**, já que a quantidade de hospedagem dedicadas a aplicação são menores comparada a arquiteturas distríbuidas. Dados retirados da [Azure](https://azure.microsoft.com/pt-br/) em 07/03/2023 mostra que um único serviço de aplicativo para ASP. NET 7 em um servidor Linux possui um custo de US$ 12,41 ou R$ 64,41 para o valor do real nesse dia. No entanto, agora imagine em um cenário em que fossem utilizado três serviços de aplicativos, sendo um apigateway e outros dois serviços de aplicativo, isso tornaria o custo para manter a aplicação muito mais caro, já que exigiria o triplo do custo.
@@ -77,8 +80,12 @@ A primeiro momento, a **arquitetura monolítica** pode ser uma otimização de t
 
 Por outro lado, esse tipo de arquitetura tem uma maior afinidade com os desenvolvedores, o que de certo modo provoca uma potencialização do custo de tempo para desenvolvimento de uma nova funcionalidade, haja vista que não há necessidade de um conhecimento tão aprofundado para casos e casos de inconsistência de tráfego de dados.
 
-
 ## Arquitetura Monolítica Distríbuida
+
+A **arquitetura monolítica distríbuida** é aquela que diversos microsserviços rodam em diferentes processos, no entanto, com o armazenamento de dados e acesso a dados centralizado em um único banco. Desse modo, a regra de negócios estão independentes, no entanto, há uma dependência entre esses processos de negócio com agentes externos como o serviço de armazenamento de dados.
+
+![image](https://user-images.githubusercontent.com/101956836/223882693-28e3d84e-228c-4d9f-849d-fc6dddbb7b1f.png)
+
 
 ## Arquitetura Microsserviços
 
