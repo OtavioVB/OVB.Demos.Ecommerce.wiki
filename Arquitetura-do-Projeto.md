@@ -91,6 +91,10 @@ A **arquitetura monolítica distríbuida** é aquela que diversos microsserviço
 
 A **arquitetura em microsserviços** é aquela que seus serviços rodam em diferentes processos, assim como, seus serviços de armazenamento de dados, de modo que cada processo contenha seus próprios dependentes externos (por exemplo, banco de dados) e suas próprias complexidades.
 
+### Custo
+
+Como dito, **arquitetura em microsserviços** por exigir uma dependência externa para cada microsserviço, assim como, um único processo para cada componente da solução, pode-se dizer que essa arquitetura possui um **custo exponencialmente** maior que a arquitetura monolítica. Imagine em um contexto em que eu tenho uma aplicação monolítica com três serviços dentro da aplicação sendo utilizado quatro dependentes externos (Banco de Dados SQL, Open Telemetry, Prometheus, Jaeger) com um custo de US$ 120,00 (dados fictícios), quebrando esse monolítico em microsserviços teríamos três serviços de aplicativos e doze dependentes externos, já que para cada processo terá um dependente externo próprio.
+
 ![image](https://user-images.githubusercontent.com/101956836/223883959-e3d854cf-4fe4-486e-b060-e1c239985415.png)
 
 
