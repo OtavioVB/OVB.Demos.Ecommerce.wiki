@@ -100,4 +100,3 @@ Como dito, **arquitetura em microsserviços** por exigir uma dependência extern
 ### Implementação
 
 No viés de implementação, arquitetura em microsserviços, pormenor, provoca a implementação de diversos padrões de arquiteturas, design patterns e boas práticas para, assim, alcançar a plenitude de funcionamento da aplicação. Embora percebe-se que a implementação é a, princípio de conversa, algo demorado, em que exige a definição de muitas ações e paradigmas de desenvolvimento, a longo prazo, a segmentação dos processos de negócio em pequenos serviços, que se relacionam por serviços centralizadores (como Api Gateway's), pode acarretar no aumento da produtividade quando se tem um número de pessoas considerável desenvolvendo o projeto.
-
