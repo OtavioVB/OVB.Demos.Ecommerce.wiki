@@ -100,3 +100,7 @@ Como dito, **arquitetura em microsserviços** por exigir uma dependência extern
 ### Implementação
 
 No viés de implementação, arquitetura em microsserviços, pormenor, provoca a implementação de diversos padrões de arquiteturas, design patterns e boas práticas para, assim, alcançar a plenitude de funcionamento da aplicação. Embora percebe-se que a implementação é a, princípio de conversa, algo demorado, em que exige a definição de muitas ações e paradigmas de desenvolvimento, a longo prazo, a segmentação dos processos de negócio em pequenos serviços, que se relacionam por serviços centralizadores (como Api Gateway's), pode acarretar no aumento da produtividade quando se tem um número de pessoas considerável desenvolvendo o projeto.
+
+### Flexibilidade
+
+A flexibilidade ascendente provocada pelo uso de microsserviços é um ponto a ser pensado, pois, como dito, o fato dos processos serem divididos em pequenos serviços fazem com que a capacidade do sistema em se modificar, pensando em processos de implementação de uma nova funcionalidade, é maior. Módulos do sistema que já foram implementados não precisam conhecer outros os outros módulos, e desse modo, a dependência entre eles são atenuadas, assim, facilitando o desenvolvimento independente de uma nova funcionalidade.
