@@ -111,6 +111,13 @@ Além disso, também providencia a facilidade de escalar aplicações que estão
 
 A implementação de arquiteturas como essa provocam a necessidade do monitoramento da aplicação com Observabilidade, para realizar um provisionamento de erros que não tangem a cobertura realizada pelos testes, mesmo que sejam E2E. Vale ressaltar que os bug's provenientes da utilização desse paradigma arquitetural são muito mais profundos do que os apresentados em monolíticos, já que normalmente, estão relacionado com inconsistência dos dados, concorrência e paralelismo de atividades.
 
+## Arquitetura do Projeto
+
+A arquitetura escolhida no projeto foi a de **microsserviços**.
+
 # Fontes
 - [Software Engineering Institute - Defining Microsservices Article](https://insights.sei.cmu.edu/blog/defining-microservices/)
 - [CIO - 7 reasons to switch to microsservices and 5 reasons you might not succeed](https://www.cio.com/article/230221/7-reasons-to-switch-to-microservices-and-5-reasons-you-might-not-succeed.html)
+
+# Agradecimentos
+Agradecendo a contribuição realizada pelas mentorias de [Marcelo Castelo Branco Alves da Silva](https://github.com/marcelocas), a qual auxiliaram o desenvolvimento dessa postagem.
