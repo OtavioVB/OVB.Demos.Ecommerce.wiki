@@ -104,3 +104,6 @@ No viés de implementação, arquitetura em microsserviços, pormenor, provoca a
 ### Flexibilidade
 
 A flexibilidade ascendente provocada pelo uso de microsserviços é um ponto a ser pensado, pois, como dito, o fato dos processos serem divididos em pequenos serviços fazem com que a capacidade do sistema em se modificar, pensando em processos de implementação de uma nova funcionalidade, é maior. Módulos do sistema que já foram implementados não precisam conhecer outros os outros módulos, e desse modo, a dependência entre eles são atenuadas, assim, facilitando o desenvolvimento independente de uma nova funcionalidade.
+
+# Fontes
+- [Software Engineering Institute](https://insights.sei.cmu.edu/blog/defining-microservices/)
