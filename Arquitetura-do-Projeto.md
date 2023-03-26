@@ -103,7 +103,13 @@ No viés de implementação, arquitetura em microsserviços, pormenor, provoca a
 
 ### Flexibilidade
 
-A flexibilidade ascendente provocada pelo uso de microsserviços é um ponto a ser pensado, pois, como dito, o fato dos processos serem divididos em pequenos serviços fazem com que a capacidade do sistema em se modificar, pensando em processos de implementação de uma nova funcionalidade, é maior. Módulos do sistema que já foram implementados não precisam conhecer outros os outros módulos, e desse modo, a dependência entre eles são atenuadas, assim, facilitando o desenvolvimento independente de uma nova funcionalidade.
+A flexibilidade ascendente provocada pelo uso de microsserviços é um ponto a ser pensado, pois, como dito, o fato dos processos serem divididos em pequenos serviços fazem com que a capacidade do sistema em se modificar, pensando em processos de implementação de uma nova funcionalidade, é maior. Módulos do sistema que já foram implementados não precisam conhecer outros os outros módulos, e desse modo, a dependência entre eles são atenuadas, assim, facilitando o desenvolvimento independente de uma nova funcionalidade. 
+
+Além disso, também providencia a facilidade de escalar aplicações que estão com estados mais críticos, seja de modo horizontal ou vertical, tendo em vista que os estados críticos estará centralizado em um único ponto e não pelo fluxo inteiro do processo, como acontece em monolíticos.
+
+### Políticas de Resiliência
+
+A implementação de arquiteturas como essa provocam a necessidade do monitoramento da aplicação com Observabilidade, para realizar um provisionamento de erros que não tangem a cobertura realizada pelos testes, mesmo que sejam E2E. Vale ressaltar que os bug's provenientes da utilização desse paradigma arquitetural são muito mais profundos do que os apresentados em monolíticos, já que normalmente, estão relacionado com inconsistência dos dados, concorrência e paralelismo de atividades.
 
 # Fontes
 - [Software Engineering Institute - Defining Microsservices Article](https://insights.sei.cmu.edu/blog/defining-microservices/)
