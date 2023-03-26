@@ -113,7 +113,7 @@ A implementação de arquiteturas como essa provocam a necessidade do monitorame
 
 ## Arquitetura do Projeto
 
-A arquitetura escolhida no projeto foi a de **microsserviços**.
+A arquitetura escolhida no projeto foi a de **microsserviços**. Para essa escolha, foi desconsiderado aspectos como tamanho da equipe técnica e conhecimento técnico, pois como apresentado, esse é um repositório de estudos pessoal, então a ideia é sempre ir se desenvolvendo, independente do cenário. Por outro lado, pensando em um cenário da necessidade de acesso de muitos usuários e a necessidade de manter a totalidade da aplicação rodando, conclui que **disponbilidade** e **escala** são dois aspectos primordiais para esse cenário.
 
 # Fontes
 - [Software Engineering Institute - Defining Microsservices Article](https://insights.sei.cmu.edu/blog/defining-microservices/)
